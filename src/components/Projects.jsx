@@ -9,7 +9,7 @@ const Projects = () => {
       title: "KisanSetu",
       description: "End-to-end farmer support platform providing crop guidance, disease detection mapping, and market prices insights to aid agricultural yield.",
       techStack: ["React", "Tailwind CSS", "Node.js", "MongoDB"],
-      github: "#",
+      github: "https://github.com/Anjali329",
       demo: "#",
       image: "bg-gradient-to-br from-emerald-400 to-green-600"
     },
@@ -17,7 +17,7 @@ const Projects = () => {
       title: "Quiz App",
       description: "Interactive application for taking quizzes across various categories, featuring dynamic scoring, timer, and progressive difficulty capabilities.",
       techStack: ["React", "JavaScript", "Tailwind CSS"],
-      github: "#",
+      github: "https://github.com/Anjali329",
       demo: "#",
       image: "bg-gradient-to-br from-purple-400 to-indigo-600"
     },
@@ -25,7 +25,7 @@ const Projects = () => {
       title: "Smart Expense Tracker",
       description: "Personal finance management tool enabling users to track expenditures, visualize spending habits, and construct sustainable budgets.",
       techStack: ["MERN Stack", "Chart.js", "Framer Motion"],
-      github: "#",
+      github: "https://github.com/Anjali329",
       demo: "#",
       image: "bg-gradient-to-br from-blue-400 to-cyan-600"
     }

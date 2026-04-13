@@ -42,25 +42,25 @@ const Contact = () => {
               <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-6">Contact Information</h3>
               
               <div className="space-y-4">
-                <a href="mailto:placeholder@email.com" className="flex items-center gap-4 text-slate-600 dark:text-slate-400 hover:text-brand-500 dark:hover:text-brand-400 transition-colors group">
+                <a href="mailto:kharadeanjali76@gmail.com" className="flex items-center gap-4 text-slate-600 dark:text-slate-400 hover:text-brand-500 dark:hover:text-brand-400 transition-colors group">
                   <div className="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-700 flex items-center justify-center group-hover:bg-brand-100 dark:group-hover:bg-brand-900/30 transition-colors">
                     <Mail size={18} className="text-slate-700 dark:text-slate-300 group-hover:text-brand-500 dark:group-hover:text-brand-400" />
                   </div>
-                  <span className="font-medium text-sm">Send an Email</span>
+                  <span className="font-medium text-sm">kharadeanjali76@gmail.com</span>
                 </a>
                 
-                <a href="#" className="flex items-center gap-4 text-slate-600 dark:text-slate-400 hover:text-brand-500 dark:hover:text-brand-400 transition-colors group">
+                <a href="https://github.com/Anjali329" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-slate-600 dark:text-slate-400 hover:text-brand-500 dark:hover:text-brand-400 transition-colors group">
                   <div className="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-700 flex items-center justify-center group-hover:bg-brand-100 dark:group-hover:bg-brand-900/30 transition-colors">
                     <FaGithub size={18} className="text-slate-700 dark:text-slate-300 group-hover:text-brand-500 dark:group-hover:text-brand-400" />
                   </div>
-                  <span className="font-medium text-sm">GitHub Profile</span>
+                  <span className="font-medium text-sm">github.com/Anjali329</span>
                 </a>
                 
-                <a href="#" className="flex items-center gap-4 text-slate-600 dark:text-slate-400 hover:text-brand-500 dark:hover:text-brand-400 transition-colors group">
+                <a href="https://www.linkedin.com/in/anjali-kharade/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-slate-600 dark:text-slate-400 hover:text-brand-500 dark:hover:text-brand-400 transition-colors group">
                   <div className="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-700 flex items-center justify-center group-hover:bg-brand-100 dark:group-hover:bg-brand-900/30 transition-colors">
                     <FaLinkedin size={18} className="text-slate-700 dark:text-slate-300 group-hover:text-brand-500 dark:group-hover:text-brand-400" />
                   </div>
-                  <span className="font-medium text-sm">LinkedIn Profile</span>
+                  <span className="font-medium text-sm">linkedin.com/in/anjali-kharade</span>
                 </a>
               </div>
             </div>

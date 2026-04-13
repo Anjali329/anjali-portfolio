@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { GraduationCap, Award, BookOpen } from 'lucide-react';
+import { GraduationCap, Award, BookOpen, FileCheck } from 'lucide-react';
 
 const Education = () => {
   const educationData = [
@@ -9,11 +9,22 @@ const Education = () => {
       institution: "JSPM RSCOE, Tathawade, Pune",
       year: "2024 – Present",
       badge: "2nd Year",
-      score: "MHT-CET: 96.93 percentile",
+      score: "CGPA: 9.55",
       scoreColor: "text-purple-600 dark:text-purple-400 bg-purple-50 dark:bg-purple-900/20 border-purple-100 dark:border-purple-800/30",
       description: "Focusing on core computer science, algorithms, MERN stack, and AI-driven application development.",
       icon: <GraduationCap className="w-7 h-7" />,
       iconBg: "bg-gradient-to-br from-brand-500 to-primary-600",
+    },
+    {
+      degree: "MHT-CET",
+      institution: "Maharashtra Common Entrance Test",
+      year: "2024",
+      badge: "State Exam",
+      score: "96.93 Percentile",
+      scoreColor: "text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/20 border-blue-100 dark:border-blue-800/30",
+      description: "Secured an outstanding percentile in the Maharashtra state-level engineering entrance examination.",
+      icon: <FileCheck className="w-7 h-7" />,
+      iconBg: "bg-gradient-to-br from-blue-500 to-indigo-600",
     },
     {
       degree: "Higher Secondary Certificate (HSC)",
@@ -61,15 +72,15 @@ const Education = () => {
           ></motion.div>
         </div>
 
-        {/* Horizontal cards grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {/* Horizontal cards grid — 4 columns on large screens */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {educationData.map((edu, index) => (
             <motion.div
               key={index}
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: index * 0.15 }}
+              transition={{ duration: 0.5, delay: index * 0.12 }}
               className="bg-white dark:bg-slate-900 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800 overflow-hidden group hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
             >
               {/* Coloured top bar */}

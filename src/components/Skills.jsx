@@ -14,16 +14,17 @@ const Skills = () => {
     {
       title: "Frameworks & Dev",
       skills: [
-        { name: "React.js", level: 80 },
-        { name: "Node.js (Basic)", level: 60 },
+        { name: "React.js", level: 50 },
+        { name: "Node.js (Basic)", level: 70 },
+        { name : "Express.js (Basic)", level: 70},
       ]
     },
     {
-      title: "Cloud & Tools",
+      title: "Core Subjects",
       skills: [
-        { name: "Azure (AZ-900)", level: 85 },
-        { name: "Git & GitHub", level: 80 },
-        { name: "Docker (Beginner)", level: 50 },
+        { name: "Operating system", level: 75 },
+        { name: "Database Management", level: 60 },
+        { name : "Data Structures & Algorithms", level: 65},
       ]
     },
     {
